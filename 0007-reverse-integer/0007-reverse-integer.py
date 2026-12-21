@@ -1,17 +1,14 @@
 class Solution:
     def reverse(self, x: int) -> int:
-        
-        if x < 0:
-            temp = -x
-        else:
-            temp = x
+        INT_MAX = 2**31 - 1
+        temp = abs(x)
         op = 0
+        
         while temp != 0:
             digit = temp % 10
+            if op > (INT_MAX - digit) // 10:
+                return 0
             op = (op * 10) + digit
-            temp = temp // 10
-        if (op > (2**31)-1) or (-op < -(2**31)) :
-            return 0
-        elif x < 0:
-            return -op
-        return op
+            temp //= 10
+            
+        return -op if x < 0 else op
