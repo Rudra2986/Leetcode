@@ -10,7 +10,6 @@ class Solution:
             else:
                 d[sorted_word] = [s]
 
-        for key in d:
-            op.append(d[key])
+        op = list(d.values())
         
         return op
