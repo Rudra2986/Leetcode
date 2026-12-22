@@ -14,6 +14,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Rudra2986/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Rudra2986/Leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Rudra2986/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Rudra2986/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Rudra2986/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Rudra2986/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Rudra2986/Leetcode/tree/master/0075-sort-colors) |
@@ -52,6 +53,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Rudra2986/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Rudra2986/Leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Rudra2986/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Rudra2986/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Rudra2986/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Rudra2986/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -83,6 +85,7 @@
 | [0014-longest-common-prefix](https://github.com/Rudra2986/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Rudra2986/Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rudra2986/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Rudra2986/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Rudra2986/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Rudra2986/Leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Rudra2986/Leetcode/tree/master/0125-valid-palindrome) |
@@ -147,6 +150,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Rudra2986/Leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Rudra2986/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Rudra2986/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Rudra2986/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Rudra2986/Leetcode/tree/master/0169-majority-element) |
