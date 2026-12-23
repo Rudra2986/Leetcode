@@ -1,17 +1,21 @@
 class Solution:
     def reverseWords(self, s: str) -> str:
-        cleaned = s.strip()
+        i = len(s) - 1
         op = []
-        word = ""
 
-        for i in cleaned:
-            if i == " ":
-                if word != "":
-                    op.append(word)
-                word = ""
-            else:
-                word+=i
+        while(i >= 0):
+            while i >= 0 and s[i] == ' ':
+                i -= 1
 
-        op.append(word)
+            if i < 0 :
+                break
 
-        return " ".join(op[::-1])
+            j = i
+            while i >= 0 and s[i] != ' ':
+                i -= 1 
+            op.append(s[i+1:j+1])
+        
+        return ' '.join(op)
+
+
+        print(' '.join(op[::-1]))
